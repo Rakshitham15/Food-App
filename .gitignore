@@ -1,0 +1,27 @@
+# Node dependencies
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Python dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+.env
+
+# Database
+*.db
+*.sqlite3
+
+# System & Editor configs
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
